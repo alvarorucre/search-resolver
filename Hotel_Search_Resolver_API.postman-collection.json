@@ -1,0 +1,65 @@
+{
+  "info": {
+    "name": "Hotel Search Resolver API",
+    "_postman_id": "8c3c3a1b-939a-46ad-9bd0-9e07d67b4f21",
+    "description": "Collection for testing the Hotel Availability Search Resolver API.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Search",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"hotelId\": \"1234aBc\",\n    \"checkIn\": \"29/12/2023\",\n    \"checkOut\": \"31/12/2023\",\n    \"ages\": [30, 29, 1, 3]\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/search",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "search"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Search Count",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/search/count?searchId={{searchId}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "search",
+            "count"
+          ],
+          "query": [
+            {
+              "key": "searchId",
+              "value": "{{searchId}}",
+              "description": "The searchId returned from POST /search"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

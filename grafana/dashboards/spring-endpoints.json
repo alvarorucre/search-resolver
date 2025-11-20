@@ -1,0 +1,29 @@
+{
+  "uid": "spring-endpoints",
+  "title": "Spring Endpoint Timings",
+  "timezone": "browser",
+  "schemaVersion": 27,
+  "version": 1,
+  "panels": [
+    {
+      "type": "graph",
+      "title": "Tiempo por endpoint (ms)",
+      "datasource": "Prometheus",
+      "targets": [
+        {
+          "expr": "sum(rate(http_server_requests_seconds_sum[$__interval])) by (uri) / sum(rate(http_server_requests_seconds_count[$__interval])) by (uri) * 1000",
+          "legendFormat": "{{uri}}"
+        }
+      ],
+      "lines": true,
+      "linewidth": 2,
+      "fill": 1,
+      "gridPos": {
+        "h": 8,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      }
+    }
+  ]
+}

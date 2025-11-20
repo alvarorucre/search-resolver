@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: 'Spring Metrics'
+    orgId: 1
+    folder: 'Spring'
+    type: file
+    disableDeletion: true
+    editable: false
+    options:
+      path: /var/lib/grafana/dashboards
