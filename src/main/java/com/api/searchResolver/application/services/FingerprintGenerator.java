@@ -6,6 +6,10 @@ import org.springframework.stereotype.Component;
 import java.util.List;
 import java.util.stream.Collectors;
 
+/**
+ * Generates a unique fingerprint for a Search object based on its attributes.
+ * The fingerprint is a string that combines the hotel ID, check-in date, check-out date
+ */
 @Component
 public class FingerprintGenerator {
     public String generate(Search search) {

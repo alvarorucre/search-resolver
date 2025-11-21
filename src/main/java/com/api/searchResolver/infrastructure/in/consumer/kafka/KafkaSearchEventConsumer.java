@@ -9,7 +9,9 @@ import com.api.searchResolver.domain.ports.out.SearchRepository;
 import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.stereotype.Component;
 
-
+/**
+ * Kafka consumer that listens for SearchEvent messages and processes them.
+ */
 @Component
 public class KafkaSearchEventConsumer {
     private final SearchRepository searchRepository;

@@ -31,7 +31,6 @@ docker-compose up --build
 The application can be configured using the following environment variables:
 - `SPRING_DATA_MONGODB_URI`: MongoDB connection URI (default: `mongodb://localhost:27017/hotel-search-resolver`)
 - `KAFKA_BOOTSTRAP_SERVERS`: Kafka bootstrap servers (default: `localhost:9092`)
-- `KAFKA_GROUP_ID`: Kafka consumer group ID (default: `hotel-search-resolver-group`)
 
 ## Postman Collection
 

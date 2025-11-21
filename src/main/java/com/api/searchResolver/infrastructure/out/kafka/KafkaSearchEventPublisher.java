@@ -8,6 +8,9 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.stereotype.Component;
 
+/**
+ * Kafka publisher that sends SearchEvent messages to a Kafka topic.
+ */
 @Component
 public class KafkaSearchEventPublisher implements SearchEventPublisher {
 

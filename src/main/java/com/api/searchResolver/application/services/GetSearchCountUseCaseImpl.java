@@ -7,6 +7,9 @@ import com.api.searchResolver.domain.ports.in.GetSearchCountUseCase;
 import com.api.searchResolver.domain.ports.out.SearchRepository;
 import org.springframework.stereotype.Service;
 
+/**
+ * Implementation of the use case to get the count of similar searches based on fingerprint.
+ */
 @Service
 public class GetSearchCountUseCaseImpl implements GetSearchCountUseCase {
 

@@ -6,6 +6,9 @@ import com.api.searchResolver.domain.ports.in.CreateSearchUseCase;
 import com.api.searchResolver.domain.ports.out.SearchEventPublisher;
 import org.springframework.stereotype.Service;
 
+/**
+ * Implementation of the use case to create a new search.
+ */
 @Service
 public class CreateSearchUseCaseImpl implements CreateSearchUseCase {
 

@@ -9,6 +9,9 @@ import org.springframework.stereotype.Component;
 
 import java.util.Optional;
 
+/**
+ * Implementation of SearchRepository using MongoDB for persistence.
+ */
 @Component
 public class SearchRepositoryImpl implements SearchRepository {
 
